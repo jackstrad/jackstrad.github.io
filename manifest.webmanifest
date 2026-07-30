@@ -1,0 +1,33 @@
+{
+  "name": "Box Closet",
+  "short_name": "Box Closet",
+  "id": "/app.html",
+  "description": "Box Closet iPhone app for resident tote registration, pickup, returns, Vault access, and activity history.",
+  "start_url": "/app.html?v=resident-flow-12-20260729",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/assets/app-icons/box-closet-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/app-icons/box-closet-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/app-icons/box-closet-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

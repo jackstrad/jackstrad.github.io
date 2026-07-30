@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+  <title>Box Closet</title>
+  <meta name="description" content="Box Closet iPhone app for resident tote registration, pickup, returns, Vault access, and activity history." />
+  <meta name="theme-color" content="#000000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Box Closet" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/app-icons/box-closet-icon-180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/app-icons/box-closet-icon-192.png" />
+  <link rel="preload" as="image" href="assets/provided/box-closet-tote-stack.png" />
+  <link rel="modulepreload" href="scripts/resident-state.mjs?v=resident-flow-12-20260729" />
+  <link rel="modulepreload" href="scripts/synthetic-fixture-registry.mjs?v=resident-flow-12-20260729" />
+  <link rel="stylesheet" href="styles/app-prototype.css?v=resident-flow-12-20260729" />
+  <script type="module" src="scripts/app-prototype.js?v=resident-flow-12-20260729"></script>
+</head>
+<body data-app-prototype data-live-app-runtime>
+  <aside class="app-proof-strip" aria-label="Box Closet privacy boundary">
+    Synthetic interface · No live resident, property, payment, warehouse, route, credential, or insurance data
+  </aside>
+
+  <section class="profile-gate" data-profile-gate aria-label="Create profile">
+    <form class="profile-card profile-card--resident" data-profile-form method="dialog" action="">
+      <div class="resident-onboarding-copy">
+        <p class="micro-label">Box Closet</p>
+        <h1>Get stuff out.</h1>
+        <div class="onboarding-flow" aria-label="How Box Closet works">
+          <span><i>1</i>Get totes</span><span><i>2</i>Pack</span><span><i>3</i>Register</span><span><i>4</i>Store</span>
+        </div>
+        <p>Totes are in your building’s Vault. Take what you need—no pre-order.</p>
+      </div>
+      <label class="profile-photo-button" data-profile-photo-trigger>
+        <span class="profile-photo-preview" data-profile-preview>+</span>
+        <input type="file" name="profilePicture" accept="image/*" />
+      </label>
+      <small class="profile-photo-status" data-profile-photo-status aria-live="polite">Stored only in this browser after save.</small>
+      <div class="profile-grid">
+        <label><span>First name</span><input required autocomplete="given-name" name="firstName" placeholder="Avery" /></label>
+        <label><span>Last name</span><input required autocomplete="family-name" name="lastName" placeholder="Synthetic" /></label>
+        <label><span>Email</span><input required autocomplete="email" inputmode="email" type="email" name="email" placeholder="you@example.com" /></label>
+        <label><span>Phone</span><input required autocomplete="tel" inputmode="tel" type="tel" name="phone" placeholder="(555) 555-5555" /></label>
+        <label class="profile-wide"><span>Residence</span>
+          <select required name="location">
+            <option value="">Select residence</option>
+            <option>Synthetic Atlas Court</option>
+            <option>Synthetic Beacon Row</option>
+            <option>Synthetic Cedar Commons</option>
+            <option>Synthetic Delta Point</option>
+            <option>Synthetic Elm Square</option>
+            <option>Synthetic Fjord Place</option>
+            <option>Synthetic Grove Terrace</option>
+            <option>Synthetic Harbor Flats</option>
+            <option>Synthetic Indigo Lofts</option>
+            <option>Synthetic Juniper Yard</option>
+            <option>Synthetic Keystone Hall</option>
+            <option>Synthetic Lantern House</option>
+          </select>
+        </label>
+      </div>
+      <button class="profile-submit" type="submit">Create profile</button>
+      <small class="profile-trust-line">Synthetic resident fixture · synthetic-resident-001 · local prototype only</small>
+    </form>
+    <section class="profile-card profile-card--recovery" data-state-recovery hidden aria-live="polite">
+      <div class="resident-onboarding-copy resident-onboarding-copy--recovery">
+        <p class="micro-label">Local demo recovery</p>
+        <h1 data-state-recovery-title>Local data needs recovery.</h1>
+        <p data-state-recovery-body>This browser saved demo data that Box Closet can't read. Nothing was changed.</p>
+      </div>
+      <div class="recovery-note">
+        <b>Safe by default</b>
+        <span>Cancel keeps local demo data untouched. Clear removes only synthetic Box Closet demo data from this browser.</span>
+      </div>
+      <div class="recovery-actions" data-state-recovery-actions></div>
+      <small class="profile-trust-line recovery-status" data-state-recovery-status>Nothing was changed.</small>
+    </section>
+  </section>
+
+  <main class="showcase" aria-labelledby="app-title">
+    <section class="story-panel">
+      <div class="eyebrow">Box Closet app</div>
+      <h1 id="app-title">Get stuff out.</h1>
+      <div class="story-actions">
+        <a class="story-button story-button--primary" href="app.html?v=resident-flow-12-20260729">iPhone</a>
+        <a class="story-button" href="mac.html">Mac</a>
+        <a class="story-button" href="index.html">Home</a>
+      </div>
+    </section>
+
+    <section class="iphone-stage" aria-label="Box Closet iPhone app">
+      <div class="iphone-shell">
+        <div class="iphone-metal"></div>
+        <div class="iphone-screen">
+          <div class="status-bar" aria-label="iPhone status bar">
+            <span>9:41</span>
+            <div class="dynamic-island" aria-hidden="true"></div>
+            <span class="status-connectivity" aria-hidden="true">
+              <i class="signal-glyph"><b></b><b></b><b></b></i>
+              <i class="wifi-glyph"></i>
+              <i class="battery-glyph"></i>
+            </span>
+          </div>
+
+          <header class="app-global-header">
+            <div class="brand-lockup brand-lockup--app-header-logo" aria-label="Box Closet">
+              <img class="brand-logo-image brand-logo-image--dark" src="assets/provided/box-closet-app-header-logo.svg" alt="Box Closet" />
+              <img class="brand-logo-image brand-logo-image--bright" src="assets/provided/box-closet-app-header-logo-dark.svg" alt="Box Closet" aria-hidden="true" />
+            </div>
+            <button class="avatar" type="button" data-action="open-settings" aria-label="Open Settings">BC</button>
+            <button class="sr-only" type="button" data-action="open-profile" aria-label="Open profile settings">Profile</button>
+          </header>
+
+          <div class="app-scroll">
+            <section class="app-screen is-active" data-screen="home" aria-label="Home screen">
+              <div class="greeting-block resident-greeting">
+                <p class="micro-label">Home</p>
+                <h2>Get stuff out.</h2>
+                <p>One action, then we handle the rest.</p>
+              </div>
+
+              <button class="vault-card vault-card--primary" type="button" data-action="open-vault">
+                <span class="vault-icon" aria-hidden="true">▣</span>
+                <span><b>Open the Vault</b><small>Take what you need · no pre-order</small></span>
+                <span class="vault-media-card" data-vault-media-card aria-hidden="true">
+                  <video class="vault-video" data-vault-stow-video autoplay muted loop playsinline preload="metadata" poster="assets/provided/box-closet-vault-stow-poster.jpg">
+                    <source src="assets/provided/box-closet-vault-stow-demo.mp4" type="video/mp4" />
+                  </video>
+                </span>
+                <i>›</i>
+              </button>
+              <button class="sr-only" type="button" data-action="vault-dropoff" aria-label="Vault access compatibility route">Vault access</button>
+
+              <div class="resident-action-grid" aria-label="Resident actions">
+                <button type="button" data-action="register-tote"><span>⌁</span><b>Register tote</b><small>Scan QR at home</small></button>
+                <button type="button" data-action="request-pickup"><span>↑</span><b>Request pickup</b><small>Vault or unit</small></button>
+                <button type="button" data-action="request-return"><span>↓</span><b>Request return</b><small>Vault or unit</small></button>
+              </div>
+
+              <div class="lifecycle-strip" aria-label="Tote lifecycle">
+                <span class="is-complete"><i>1</i>Get totes</span>
+                <span class="is-complete"><i>2</i>Pack</span>
+                <span><i>3</i>Register</span>
+                <span><i>4</i>Store</span>
+              </div>
+
+              <article class="billing-trust-card">
+                <div><p>Pay only while stored</p><b data-billing-summary>1 tote · $15/mo</b><small>Billing starts at facility acceptance and stops at storage scan-out for return.</small></div>
+                <span>Synthetic activity</span>
+              </article>
+
+              <div class="quick-grid resident-quick-grid">
+                <article role="button" tabindex="0" data-action="open-memories"><b data-tote-count>2</b><span>totes</span></article>
+                <article role="button" tabindex="0" data-action="open-route"><b data-vault-capacity>5</b><span>demo Vault spaces</span></article>
+                <article role="button" tabindex="0" data-action="open-exceptions"><b data-alert-count>0</b><span>alerts</span></article>
+              </div>
+            </section>
+
+            <section class="app-screen" data-screen="closet" aria-label="Closet screen">
+              <header class="screen-title resident-screen-title"><p>Closet</p><h2>Your totes</h2><span>Home and stored, together.</span></header>
+              <div class="closet-filter" role="group" aria-label="Filter totes">
+                <button class="is-active" type="button" data-tote-filter="all">All</button>
+                <button type="button" data-tote-filter="at_home">At home</button>
+                <button type="button" data-tote-filter="stored">Stored</button>
+              </div>
+              <div class="resident-closet-list" data-closet-list>
+                <article class="closet-item featured" data-action="open-detail" data-tote-id="synthetic-tote-2041" tabindex="0" role="button">
+                  <video class="closet-media" data-closet-stack-video autoplay muted loop playsinline preload="metadata" poster="assets/provided/box-closet-tote-stack-poster.jpg" aria-label="Stacked Box Closet totes">
+                    <source src="assets/provided/box-closet-tote-stack-demo.mp4" type="video/mp4" />
+                  </video>
+                  <div><h3>Winter gear</h3><p>synthetic-tote-2041 · Synthetic Shelf B-14</p><span>In storage</span></div>
+                </article>
+              </div>
+              <button class="secondary-action register-tote-action" type="button" data-action="register-tote">Scan and register tote</button>
+            </section>
+
+            <section class="app-screen" data-screen="activity" aria-label="Activity screen">
+              <header class="screen-title resident-screen-title"><p>Activity</p><h2>Every handoff.</h2><span>Access, scans, custody, and storage.</span></header>
+              <div class="timeline-list timeline-list--compact">
+                <article><i></i><div><b>Shelf confirmed</b><span>Winter gear · Synthetic B-14</span></div></article>
+                <article><i></i><div><b>Demo tote identity</b><span>synthetic-tote-2041 · local prototype state</span></div></article>
+                <article><i></i><div><b>Demo Vault event</b><span>No live door connection</span></div></article>
+              </div>
+              <div class="media-proof-grid" data-media-proof-grid aria-label="Box Closet visual history">
+                <img src="assets/provided/box-closet-vault-sequence-collage.jpg" alt="Vault sequence collage" />
+                <img src="assets/provided/box-closet-lpn-tote-top.jpg" alt="LPN tote top detail" />
+                <img src="assets/provided/box-closet-facility-exterior.jpg" alt="Box Closet facility exterior" />
+              </div>
+              <button class="secondary-action" type="button" data-action="open-proof">View full history</button>
+            </section>
+          </div>
+
+          <nav class="tab-bar" aria-label="Box Closet app tabs">
+            <button class="tab is-active" type="button" data-tab="home" aria-label="Home tab"><span>⌂</span><b>Home</b></button>
+            <button class="tab" type="button" data-tab="closet" aria-label="Closet tab"><span>▭</span><b>Closet</b></button>
+            <button class="tab" type="button" data-tab="activity" aria-label="Activity tab"><span>◷</span><b>Activity</b></button>
+          </nav>
+
+          <div class="sheet" data-sheet aria-hidden="true">
+            <div class="sheet-scrim" data-action="close-sheet"></div>
+            <section class="sheet-panel" data-settings-panel role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+              <button class="sheet-close" type="button" data-action="close-sheet" aria-label="Close">×</button>
+              <p class="micro-label" data-sheet-kicker>Resident action</p>
+              <h2 id="sheet-title" data-sheet-title>Choose an action</h2>
+              <p data-sheet-body>One clear step at a time.</p>
+              <div class="sheet-options" data-sheet-options>
+                <button type="button" data-action="confirm-option">Continue</button>
+              </div>
+              <div class="sheet-confirmation" data-sheet-confirmation aria-live="polite">Ready.</div>
+              <div class="custody-proof" data-custody-proof>
+                <b>Status</b>
+                <span>Local synthetic events · production requires verified scans</span>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <input class="vault-camera-input" data-vault-camera type="file" accept="image/*" capture="environment" aria-label="Scan Vault barcode" />
+  <input class="vault-camera-input" data-tote-camera type="file" accept="image/*" capture="environment" aria-label="Scan tote QR code" />
+
+  <p class="install-note">Install note: open this route in Safari, tap Share, then Add to Home Screen. In Home Screen mode this page becomes the full-screen Box Closet phone app.</p>
+</body>
+</html>

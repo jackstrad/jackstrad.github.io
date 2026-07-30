@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Box Closet — Mac App Prototype</title>
+  <meta name="description" content="Apple-like Box Closet Mac app prototype for resident requests, route board, Vault operations, and custody ledger." />
+  <link rel="stylesheet" href="styles/mac-prototype.css" />
+</head>
+<body data-mac-prototype>
+  <div class="privacy-pill">Synthetic prototype · No live resident, property, payment, warehouse, route, credential, or insurance data</div>
+
+  <main class="mac-stage" aria-labelledby="mac-title">
+    <section class="mac-copy">
+      <p class="eyebrow">Box Closet desktop command center</p>
+      <h1 id="mac-title">Box Closet for Mac</h1>
+      <p>A premium desktop application for the team: resident requests, route board, Vault operations, warehouse shelfing, and custody ledger all in one Apple-like Mac window.</p>
+      <div class="route-links">
+        <a href="app.html">Open iPhone app</a>
+        <a href="resident.html">Resident system</a>
+      </div>
+    </section>
+
+    <section class="mac-window" aria-label="Box Closet Mac app window">
+      <header class="window-chrome">
+        <div class="traffic-lights" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="window-title">Box Closet OS</div>
+        <div class="window-actions">9:41 AM · Dallas Pilot</div>
+      </header>
+
+      <div class="mac-shell">
+        <aside class="sidebar" aria-label="Mac app sidebar">
+          <div class="brand-row"><img src="assets/provided/box-closet-logo-cube.png" alt="Box Closet logo" /><b>Box Closet</b></div>
+          <nav>
+            <a class="active" href="#overview">Overview</a>
+            <a href="#requests">Resident requests</a>
+            <a href="#routes">Route board</a>
+            <a href="#vault">Vault operations</a>
+            <a href="#ledger">Custody ledger</a>
+          </nav>
+          <div class="sidebar-card"><span>Today</span><b>0 exceptions</b><small>All synthetic demo flows are inside expected custody windows.</small></div>
+        </aside>
+
+        <section class="workspace" id="overview">
+          <div class="toolbar">
+            <div><p class="eyebrow">Today’s storage command center</p><h2>Every resident request, route, and tote handoff in one place.</h2></div>
+            <button>Export pilot view</button>
+          </div>
+
+          <div class="desktop-grid">
+            <article class="metric-card"><span>Resident requests</span><b>14</b><p>7 returns · 5 dropoffs · 2 support</p></article>
+            <article class="metric-card"><span>Route board</span><b>3</b><p>Two active routes and one staging run.</p></article>
+            <article class="metric-card"><span>Vault operations</span><b>22</b><p>Locker events verified today.</p></article>
+            <article class="metric-card"><span>Custody ledger</span><b>100%</b><p>Every tote has a current proof state.</p></article>
+          </div>
+
+          <div class="main-grid">
+            <article class="hero-panel" id="requests">
+              <div class="panel-copy">
+                <p class="eyebrow">Featured resident request</p>
+                <h3>Winter gear</h3>
+                <p>Synthetic Shelf B-14 · Request return · next synthetic route Tue 2–5 PM. The same tote shown in the iPhone app appears here with operational status for the team.</p>
+                <div class="pill-row"><span>Request return</span><span>In storage</span><span>12 photo memories</span></div>
+              </div>
+              <img src="assets/provided/box-closet-tote-stack.png" alt="Box Closet stacked totes" />
+            </article>
+
+            <article class="vault-panel" id="vault">
+              <img src="assets/visuals/box-closet-realistic-vault-room.png" alt="Synthetic Box Closet Vault room" />
+              <div><p class="eyebrow">Vault dropoff</p><h3>Vault access queue</h3><p>One-time codes, locker deposit confirmations, and driver pickup scans are separated so operations can see the exact risk point.</p></div>
+            </article>
+          </div>
+
+          <section class="ledger" id="ledger" aria-label="Custody ledger">
+            <div class="ledger-head"><p class="eyebrow">Custody ledger</p><h3>Proof trail</h3></div>
+            <div class="ledger-row"><b>synthetic-resident-001</b><span>Winter gear</span><span>Resident sealed</span><i>Synthetic 9:02 AM</i></div>
+            <div class="ledger-row"><b>synthetic-vault-014</b><span>Vault dropoff</span><span>Locker verified</span><i>Synthetic 9:14 AM</i></div>
+            <div class="ledger-row"><b>synthetic-route-022</b><span>Route board</span><span>Driver scanned</span><i>Synthetic 9:31 AM</i></div>
+            <div class="ledger-row"><b>synthetic-shelf-b14</b><span>Warehouse</span><span>Shelf confirmed</span><i>Synthetic 9:48 AM</i></div>
+          </section>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 320 190" role="img" aria-labelledby="title desc" shape-rendering="geometricPrecision">
+  <title id="title">Box Closet</title>
+  <desc id="desc">High-resolution stacked Box Closet logo: blue tote icon above dark Box Closet wordmark on a light tote-style tile.</desc>
+  <rect x="3" y="3" width="314" height="184" rx="18" fill="#f5f5f7" stroke="#e5e5ea" stroke-width="2"/>
+
+  <g transform="translate(116 11)" fill="none" stroke="#2f7fa6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke">
+    <path d="M22 52h78c10 0 18 8 18 18v42c0 10-8 18-18 18H22c-10 0-18-8-18-18V70c0-10 8-18 18-18Z"/>
+    <path d="M10 80h102"/>
+    <path d="M32 52V28c0-7 6-13 13-13h32c7 0 13 6 13 13v24"/>
+    <path d="M48 32h26"/>
+    <path d="M42 96c10 9 28 9 38 0"/>
+  </g>
+
+  <text x="160" y="177"
+        text-anchor="middle"
+        fill="#1d1d1f"
+        font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif"
+        font-size="48"
+        font-weight="400"
+        letter-spacing="-1.55">Box Closet</text>
+</svg>
